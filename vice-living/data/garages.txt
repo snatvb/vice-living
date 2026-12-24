@@ -1,0 +1,142 @@
+# Vice Living: garages for sale (Real Estate app), the ones no mission or activity uses. Made by character-creator\homes\make_garages.py.
+# id|label|district|region|origin x|y|z|turn (rad)|room min x|y|z|room max x|y|z (local)|spaces|price|design|door x,y,z,heading (the car's spot on the driveway)|home it comes with (homes.txt id; empty: sold on its own)|the design's door side (0-3; -1 not known)
+Gloshc01loshc01grg1gfabespoke|Garage 1, Kelly County|Kelly County|Counties & Wilderness|-5636.475|4490.835|16.897|1.0920|-3.07|-3.69|-0.04|3.20|5.02|4.64|2|62000|lo_shc01_grg_1_gfa|-5629.98,4487.53,16.78,-2.050||-1
+Gmacfm02intgrg2gfabespoke|Garage 2, Kelly County|Kelly County|Counties & Wilderness|-5585.594|1089.168|53.747|-0.8727|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|30000|int_grg_2_gfa|-5591.66,1084.25,53.49,2.269||2
+Gtw315intgrg4gfabespoke|Garage 3, Kelly County|Kelly County|Counties & Wilderness|-2654.332|4380.501|22.190|2.0682|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-2661.44,4376.60,22.16,2.068||3
+Gtw315intgrg4gfabespoke1|Garage of House 2, Kelly County|Kelly County|Counties & Wilderness|-2596.555|4274.691|22.170|2.0473|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|31500|int_grg_4_gfa|-2603.75,4270.94,22.08,2.047|Htw315tw315hse1gfa|3
+Gnbrnf01intgrg1gfabespoke|Garage 1, Leonard County|Leonard County|Counties & Wilderness|-2208.442|6018.847|72.629|-0.1648|-2.75|-3.67|-0.04|2.84|3.64|4.24|1|29000|int_grg_1_gfa|-2209.59,6011.67,72.34,2.977||-1
+Gnb01eintgrg13gfa|Garage of Mansion 1, Leonard County|Leonard County|Counties & Wilderness|145.426|4980.239|3.888|-1.3439|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|31000|int_grg_13_gfa|143.69,4987.76,3.96,0.227|Hnb01eintman7gfa|0
+Gnb01eintgrg8gfabespoke|Garage 2, Leonard County|Leonard County|Counties & Wilderness|182.754|4868.615|3.719|-2.9583|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|61000|int_grg_8_gfa|181.32,4875.83,3.61,0.183||2
+Gfhshl05intgrg2gfabespoke|Garage 1, Counties & Wilderness|Counties & Wilderness|Counties & Wilderness|-4545.351|7529.840|2.905|1.0472|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|30000|int_grg_2_gfa|-4538.65,7525.82,2.89,-2.094||2
+Gnbrnf01intgrg4gfabespoke|Garage 2, Counties & Wilderness|Counties & Wilderness|Counties & Wilderness|-1704.392|5925.005|51.010|-1.9199|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1696.76,5922.26,51.12,-1.920||3
+Gfhshl06intgrg6gfabespoke|Garage 1, Lummox County|Lummox County|Counties & Wilderness|-2506.849|7939.404|24.168|0.0349|-6.78|-4.08|-0.04|6.85|4.06|3.64|4|146000|int_grg_6_gfa|-2506.55,7931.73,24.17,-3.107||2
+Gmacfm05intgrg2gfabespoke|Garage 1, Mariana County|Mariana County|Counties & Wilderness|-5673.208|-83.363|2.117|-0.0349|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|30000|int_grg_2_gfa|-5673.62,-91.16,2.23,3.107||2
+Gtw729intgrg5gfabespoke|Garage 2, Mariana County|Mariana County|Counties & Wilderness|-4711.376|-2999.683|2.431|-0.4437|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|30000|int_grg_5_gfa|-4714.43,-3006.11,2.47,2.698||2
+Gtw730intgrg1gfabespoke|Garage 3, Mariana County|Mariana County|Counties & Wilderness|-4561.338|-2935.918|1.657|0.0450|-2.75|-3.67|-0.04|2.84|3.64|4.24|1|29000|int_grg_1_gfa|-4560.97,-2943.18,1.73,-3.097||-1
+Gmamar04intgrg2gfabespoke|Garage 4, Mariana County|Mariana County|Counties & Wilderness|-4064.385|-3116.709|5.348|-4.1888|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|30000|int_grg_2_gfa|-4057.55,-3112.92,5.46,-1.047||2
+Gvk05intgrg13gfa|Garage 5, Mariana County|Mariana County|Counties & Wilderness|-448.972|-2745.725|2.925|-1.4385|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|-449.99,-2738.07,2.89,0.132||0
+Gnblel02bintgrg7gfabespoke1|Garage 1, Vice-Dale County|Vice-Dale County|Counties & Wilderness|-139.969|3348.611|2.959|-0.6948|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|67000|int_grg_7_gfa|-145.80,3341.53,2.96,2.447||2
+Gnblel02bintgrg7gfabespoke5|Garage 2, Vice-Dale County|Vice-Dale County|Counties & Wilderness|-82.547|3291.347|2.932|-0.7595|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|67000|int_grg_7_gfa|-88.82,3284.66,2.93,2.382||2
+Gnblel02bintgrg7gfabespoke2|Garage 3, Vice-Dale County|Vice-Dale County|Counties & Wilderness|33.989|3182.729|2.916|-0.7350|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|67000|int_grg_7_gfa|27.88,3175.89,2.92,2.407||2
+Gnb46intgrg12gfa|Garage 4, Vice-Dale County|Vice-Dale County|Counties & Wilderness|412.618|2229.052|3.796|-0.0401|-1.81|-0.01|-0.04|8.86|13.51|3.31|4|146000|int_grg_12_gfa|407.48,2236.01,3.80,1.531||0
+Gvi05bintgrg13gfa|Garage 5, Vice-Dale County|Vice-Dale County|Counties & Wilderness|454.399|1375.015|2.450|-1.3090|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|452.40,1382.47,2.45,0.262||0
+Gvi05bintgrg11gfabespoke|Garage 6, Vice-Dale County|Vice-Dale County|Counties & Wilderness|464.628|1448.313|1.605|0.8116|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|63000|int_grg_11_gfa|459.56,1442.50,1.61,2.382||0
+Gvi07bintgrg13gfa|Garage 7, Vice-Dale County|Vice-Dale County|Counties & Wilderness|511.789|1160.922|2.459|1.3090|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|513.77,1168.32,2.31,-0.262||0
+Gvi07bintgrg11gfabespoke|Garage 8, Vice-Dale County|Vice-Dale County|Counties & Wilderness|524.543|1131.360|1.605|1.8326|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|63000|int_grg_11_gfa|526.85,1124.00,1.63,-2.880||0
+Gvi05intgrg13gfa|Garage 9, Vice-Dale County|Vice-Dale County|Counties & Wilderness|527.110|1462.281|2.450|-3.7001|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|533.66,1458.19,2.42,-2.129||0
+Gvi07bintgrg13gfa1|Garage 10, Vice-Dale County|Vice-Dale County|Counties & Wilderness|549.362|1058.937|2.325|-0.8029|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|544.00,1064.49,2.18,0.768||0
+Gvi05intgrg8gfabespoke|Garage 11, Vice-Dale County|Vice-Dale County|Counties & Wilderness|551.989|1402.690|2.246|0.2655|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|61000|int_grg_8_gfa|554.01,1395.61,2.08,-2.876||2
+Gnb47intgrg9gfabespoke2|Garage 12, Vice-Dale County|Vice-Dale County|Counties & Wilderness|562.282|2842.023|3.024|0.9687|-5.07|-5.30|-0.04|5.30|5.33|3.31|3|100000|int_grg_9_gfa|569.68,2837.08,3.00,-2.173||2
+Gnb47intgrg9gfabespoke1|Garage 13, Vice-Dale County|Vice-Dale County|Counties & Wilderness|581.835|2850.894|3.024|-0.6021|-5.07|-5.30|-0.04|5.30|5.33|3.31|3|100000|int_grg_9_gfa|576.89,2843.49,3.03,2.539||2
+Gvi05intgrg13gfa1|Garage 14, Vice-Dale County|Vice-Dale County|Counties & Wilderness|583.107|1329.430|2.451|1.8326|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|585.11,1321.97,2.40,-2.880||0
+Gnb47intgrg9gfabespoke|Garage 15, Vice-Dale County|Vice-Dale County|Counties & Wilderness|591.246|2844.418|3.024|-0.6021|-5.07|-5.30|-0.04|5.30|5.33|3.31|3|100000|int_grg_9_gfa|586.30,2837.02,3.02,2.539||2
+Gvi08intgrg6gfabespoke|Garage 16, Vice-Dale County|Vice-Dale County|Counties & Wilderness|598.011|462.928|2.055|-3.7006|-6.78|-4.08|-0.04|6.85|4.06|3.64|4|146000|int_grg_6_gfa|602.05,469.46,2.09,-0.559||2
+Gvi07intgrg13gfa|Garage 17, Vice-Dale County|Vice-Dale County|Counties & Wilderness|611.732|1219.514|2.319|1.8326|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|613.73,1212.06,2.34,-2.880||0
+Gvi07intgrg8gfabespoke|Garage 18, Vice-Dale County|Vice-Dale County|Counties & Wilderness|614.624|1167.730|2.193|0.2706|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|61000|int_grg_8_gfa|616.68,1160.66,2.09,-2.871||2
+Gvi07intgrg11gfabespoke|Garage of Mansion 2, Vice-Dale County|Vice-Dale County|Counties & Wilderness|633.677|1114.595|1.605|-1.5882|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|31500|int_grg_11_gfa|633.49,1122.31,1.62,-0.017|Hvi07intman7gfa|0
+Gvi04intgrg11gfabespoke|Garage 19, Vice-Dale County|Vice-Dale County|Counties & Wilderness|832.128|1278.551|1.557|-2.8798|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|63000|int_grg_11_gfa|839.49,1280.86,1.55,-1.309||0
+Gvi04intgrg13gfa1|Garage 20, Vice-Dale County|Vice-Dale County|Counties & Wilderness|887.438|1287.709|2.364|0.2531|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|879.96,1285.78,2.27,1.824||0
+Gvi04intgrg8gfabespoke|Garage 21, Vice-Dale County|Vice-Dale County|Counties & Wilderness|929.409|1309.477|2.260|-1.3053|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|61000|int_grg_8_gfa|922.33,1307.45,2.18,1.836||2
+Gvi04intgrg13gfa|Garage 22, Vice-Dale County|Vice-Dale County|Counties & Wilderness|973.777|1316.107|2.278|0.6021|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|967.41,1311.73,2.31,2.173||0
+Gvk05intgrg11gfabespoke|Garage 1, Catalan Key|Catalan Key|Keys & Islands|-252.486|-2544.335|2.179|0.7735|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|63000|int_grg_11_gfa|-257.78,-2549.95,2.33,2.344||0
+Gvi15intgrg8gfabespoke|Garage 1, Rialto Islands|Rialto Islands|Keys & Islands|166.314|1226.665|2.258|1.8413|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|104000|int_grg_8_gfa|173.38,1228.72,2.26,-1.300||2
+Gvi16intgrg11gfabespoke|Garage 2, Rialto Islands|Rialto Islands|Keys & Islands|294.886|1264.975|1.431|0.2603|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|107000|int_grg_11_gfa|287.52,1262.68,1.44,1.831||0
+Gvi16intgrg8gfabespoke|Garage of Mansion 1, Rialto Islands|Rialto Islands|Keys & Islands|342.343|1237.850|2.222|0.2705|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|52000|int_grg_8_gfa|344.40,1230.78,2.03,-2.871|Hvi16intman7gfa|2
+Gvi05bintgrg8gfabespoke|Garage 3, Rialto Islands|Rialto Islands|Keys & Islands|485.947|1298.310|2.199|-2.8674|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|104000|int_grg_8_gfa|483.86,1305.37,2.05,0.274||2
+Gvi06intgrg11gfabespoke|Garage 4, Rialto Islands|Rialto Islands|Keys & Islands|532.839|1288.514|1.620|0.2618|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|107000|int_grg_11_gfa|525.48,1286.20,1.64,1.833||0
+Gvi10intgrg6gfabespoke|Garage 1, Starfish Island|Starfish Island|Keys & Islands|815.608|433.232|2.965|-0.9860|-6.78|-4.08|-0.04|6.85|4.06|3.64|4|249000|int_grg_6_gfa|809.22,428.96,2.89,2.156||2
+Gvi09intgrg6gfabespoke|Garage 2, Starfish Island|Starfish Island|Keys & Islands|929.465|633.206|3.452|-2.2064|-6.78|-4.08|-0.04|6.85|4.06|3.64|4|249000|int_grg_6_gfa|923.26,637.74,3.43,0.935||2
+Gvi11intgrg4gfabespoke|Garage 3, Starfish Island|Starfish Island|Keys & Islands|961.138|649.324|1.984|-4.1365|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|107000|int_grg_4_gfa|954.36,644.88,2.03,2.147||3
+Gvi11vi11grg1gfabespoke|Garage 4, Starfish Island|Starfish Island|Keys & Islands|967.269|539.138|2.781|-0.1308|-5.09|-3.08|-0.05|5.12|3.16|3.84|2|111000|vi11_grg_1_gfa|958.66,540.31,2.78,1.440||-1
+Gloafm02intgrg2gfabespoke|Garage 1, Ambrosia|Ambrosia|Towns|-3591.640|3992.020|49.546|1.7366|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|33000|int_grg_2_gfa|-3583.91,3993.18,49.32,-1.405||2
+Gloafm04intgrg1gfabespoke|Garage 2, Ambrosia|Ambrosia|Towns|-3181.575|3753.486|23.851|-1.8762|-2.75|-3.67|-0.04|2.84|3.64|4.24|1|32000|int_grg_1_gfa|-3188.52,3755.63,23.80,1.265||-1
+Gtw313intgrg4gfabespoke|Garage of House 1, Kelly County|Ambrosia|Towns|-2697.336|4321.060|22.234|-1.0908|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|34500|int_grg_4_gfa|-2690.16,4324.84,22.19,-1.091|Htw313inthse5gfa|3
+Gtw314intgrg4gfabespoke|Garage 3, Ambrosia|Ambrosia|Towns|-2628.186|4186.989|22.251|-1.0786|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|69000|int_grg_4_gfa|-2621.06,4190.85,22.11,-1.079||3
+Gtw501intgrg4gfabespoke|Garage 1, Belville|Belville|Towns|-1671.153|2872.002|14.715|-2.5290|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1666.46,2865.39,14.56,-2.529||3
+Gtw502intgrg4gfabespoke|Garage 2, Belville|Belville|Towns|-1501.445|2986.273|14.893|-2.7629|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1498.41,2978.75,14.79,-2.763||3
+Gtw505intgrg4gfabespoke1|Garage 3, Belville|Belville|Towns|-1479.848|2943.701|14.550|0.1920|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1481.43,2951.66,14.46,0.192||3
+Gtw510intgrg4gfabespoke|Garage 4, Belville|Belville|Towns|-1463.476|2664.997|10.296|0.7148|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1468.82,2671.10,10.32,0.715||3
+Gtw502intgrg8gfabespoke|Garage 5, Belville|Belville|Towns|-1398.842|3045.536|17.374|-2.8362|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|61000|int_grg_8_gfa|-1401.15,3052.53,17.49,0.305||2
+Gtw505intgrg4gfabespoke|Garage 6, Belville|Belville|Towns|-1382.485|2944.449|13.277|-0.0000|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1382.52,2952.56,13.35,-0.000||3
+Gtw503intgrg4gfabespoke|Garage 7, Belville|Belville|Towns|-1294.727|2993.712|13.955|-3.1503|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1294.76,2985.60,13.67,3.133||3
+Gtw503intgrg4gfabespoke1|Garage 8, Belville|Belville|Towns|-1203.789|2970.315|12.659|3.7591|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1209.55,2966.23,12.37,2.188||3
+Gtw512intgrg4gfabespoke|Garage 9, Belville|Belville|Towns|-1091.441|2665.666|10.228|0.3491|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1094.25,2673.27,10.08,0.349||3
+Gtw512intgrg4gfabespoke1|Garage 10, Belville|Belville|Towns|-1058.835|2677.499|10.396|0.3630|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-1061.75,2685.07,10.20,0.363||3
+Gtw512intgrg4gfabespoke2|Garage 11, Belville|Belville|Towns|-970.235|2738.463|10.064|1.0140|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-977.14,2742.72,10.12,1.014||3
+Gtrmari01intgrg3gfabespoke|Garage 1, Capri|Capri|Towns|-8008.013|-524.681|1.831|1.5865|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|44000|int_grg_3_gfa|-8000.80,-524.57,1.69,-1.555||2
+Gtw401intgrg13gfa|Garage 2, Capri|Capri|Towns|-7438.839|365.010|2.563|-0.6370|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|93000|int_grg_13_gfa|-7445.04,369.60,2.48,0.934||0
+Gtw402bintgrg11gfabespoke|Garage 3, Capri|Capri|Towns|-7433.270|605.602|1.513|1.7421|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|94000|int_grg_11_gfa|-7431.64,598.06,1.55,-2.970||0
+Gtw401intgrg8gfabespoke|Garage 4, Capri|Capri|Towns|-7405.931|368.782|2.181|-2.0071|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|92000|int_grg_8_gfa|-7412.64,371.81,2.08,1.134||2
+Gtw402cintgrg8gfabespoke|Garage 5, Capri|Capri|Towns|-7334.571|521.055|2.246|-2.0906|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|92000|int_grg_8_gfa|-7341.01,524.63,2.13,1.051||2
+Gtw402cintgrg13gfa|Garage 6, Capri|Capri|Towns|-7329.389|561.151|2.451|-3.6652|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|93000|int_grg_13_gfa|-7322.70,557.29,2.40,-2.094||0
+Gtw402intgrg11gfabespoke|Garage 7, Capri|Capri|Towns|-7317.392|735.585|1.841|-1.9097|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|94000|int_grg_11_gfa|-7315.14,742.96,1.85,-0.339||0
+Gtw401cintgrg11gfabespoke|Garage 8, Capri|Capri|Towns|-7309.820|258.434|1.814|-4.1095|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|94000|int_grg_11_gfa|-7305.18,252.27,1.78,-2.539||0
+Gtw411intgrg4gfabespoke|Garage 9, Capri|Capri|Towns|-7165.539|454.987|3.798|-2.2218|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|94000|int_grg_4_gfa|-7159.07,450.10,3.87,-2.222||3
+Gtw411intgrg4gfabespoke1|Garage 10, Capri|Capri|Towns|-7153.652|471.338|3.990|-2.4696|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|94000|int_grg_4_gfa|-7148.58,465.01,3.95,-2.470||3
+Gtw411intgrg4gfabespoke2|Garage 11, Capri|Capri|Towns|-7077.890|497.361|4.723|-3.0561|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|94000|int_grg_4_gfa|-7077.16,489.28,4.82,-3.056||3
+Gtw404cintgrg13gfa1|Garage 12, Capri|Capri|Towns|-6813.518|-257.775|2.465|-0.3927|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|93000|int_grg_13_gfa|-6820.65,-254.82,2.44,1.178||0
+Gtw404intgrg11gfabespoke|Garage 13, Capri|Capri|Towns|-6806.400|-205.017|3.842|-0.3492|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|94000|int_grg_11_gfa|-6813.76,-202.68,3.85,1.222||0
+Gtw404cintgrg13gfa|Garage 14, Capri|Capri|Towns|-6679.016|-361.157|2.506|0.4363|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|93000|int_grg_13_gfa|-6686.01,-364.42,2.47,2.007||0
+Gtw404bintgrg13gfa|Garage 15, Capri|Capri|Towns|-6604.724|-311.725|4.671|-3.9706|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|93000|int_grg_13_gfa|-6599.51,-317.42,4.58,-2.400||0
+Gtw404bintgrg8gfabespoke|Garage 16, Capri|Capri|Towns|-6577.855|-356.177|5.170|0.7456|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|92000|int_grg_8_gfa|-6572.79,-361.52,5.10,-2.396||2
+Gloint103intgrg4gfabespoke|Garage 1, Emerald Springs|Emerald Springs|Towns|-4982.847|2399.548|26.033|-1.0472|-3.53|-4.51|-0.04|3.46|4.51|3.13|2|63000|int_grg_4_gfa|-4975.84,2403.63,25.93,-1.047||3
+Gtw211intgrg1gfabespoke|Garage 1, Hamlet|Hamlet|Towns|-2818.519|-3330.844|3.455|1.4748|-2.75|-3.67|-0.04|2.84|3.64|4.24|1|29000|int_grg_1_gfa|-2817.89,-3324.44,3.58,-0.096||-1
+Gky45intgrg5gfabespoke4|Garage of House 3, Key Lento|Key Lento|Towns|-2853.823|-6239.814|1.883|0.7564|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2848.94,-6244.99,1.88,-2.385|Hky45inthse10gfa1|2
+Gky45intgrg5gfabespoke2|Garage of House 4, Key Lento|Key Lento|Towns|-2833.250|-6219.520|1.678|0.7894|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2828.20,-6224.53,1.67,-2.352|Hky45inthse6gfa|2
+Gky45intgrg5gfabespoke3|Garage of House 5, Key Lento|Key Lento|Towns|-2797.883|-6184.078|2.266|0.9519|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2792.08,-6188.21,2.28,-2.190|Hky45inthse6gfa2|2
+Gky45intgrg5gfabespoke|Garage of House 6, Key Lento|Key Lento|Towns|-2752.093|-6078.301|2.018|1.0283|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2746.00,-6081.98,2.02,-2.113|Hky45inthse10gfa|2
+Gky45intgrg5gfabespoke1|Garage of House 7, Key Lento|Key Lento|Towns|-2743.903|-6064.336|2.033|1.0230|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2737.82,-6068.04,2.03,-2.119|Hky45inthse6gfa1|2
+Gky47intgrg5gfabespoke|Garage of House 8, Key Lento|Key Lento|Towns|-2701.848|-6374.944|2.766|0.8004|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2696.74,-6379.90,2.76,-2.341|Hky47inthse10gfa|2
+Gky41intgrg5gfabespoke|Garage of House 9, Key Lento|Key Lento|Towns|-2686.979|-5941.032|2.426|1.0546|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2680.79,-5944.55,2.37,-2.087|Hky41inthse10gfa|2
+Gky48intgrg5gfabespoke|Garage of House 10, Key Lento|Key Lento|Towns|-2567.900|-6291.123|3.320|-2.2757|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2573.32,-6286.51,3.33,0.866|Hky48inthse6gfa|2
+Gky35intgrg3gfabespoke|Garage 1, Key Lento|Key Lento|Towns|-2324.002|-5531.264|1.923|-0.0054|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|47000|int_grg_3_gfa|-2324.04,-5538.47,1.89,3.136||2
+Gky40intgrg5gfabespoke|Garage of House 11, Key Lento|Key Lento|Towns|-2291.055|-5850.824|1.896|-2.2515|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-2296.59,-5846.34,1.89,0.890|Hky40inthse10gfa|2
+Gky40intgrg3gfabespoke|Garage 2, Key Lento|Key Lento|Towns|-2264.929|-5926.235|1.933|-2.2176|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|47000|int_grg_3_gfa|-2270.68,-5921.89,1.93,0.924||2
+Gky27intgrg3gfabespoke|Garage 3, Key Lento|Key Lento|Towns|-2187.135|-5238.282|2.370|-0.8489|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|47000|int_grg_3_gfa|-2192.55,-5243.05,2.36,2.293||2
+Gky29bintgrg3gfabespoke|Garage 4, Key Lento|Key Lento|Towns|-2004.016|-5531.645|2.662|1.0481|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|47000|int_grg_3_gfa|-1997.77,-5535.24,2.66,-2.093||2
+Gky29intgrg5gfabespoke|Garage of House 12, Key Lento|Key Lento|Towns|-1865.117|-5335.648|2.498|-1.1063|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|24500|int_grg_5_gfa|-1871.48,-5338.84,2.55,2.035|Hky29exkeylentopartyafterinthse6gfa|2
+Gnblel05nblel05grg1gfabespoke|Garage 1, Millport|Millport|Towns|-986.542|5990.679|47.926|-1.0908|-2.95|-4.21|-0.04|2.68|4.96|4.21|1|32000|nb_lel05_grg_1_gfa|-993.53,5987.19,47.79,2.051||-1
+Gtw1010intgrg1gfabespoke|Garage 1, Port Gellhorn|Port Gellhorn|Towns|-6849.452|3777.648|2.556|-0.6245|-2.75|-3.67|-0.04|2.84|3.64|4.24|1|21000|int_grg_1_gfa|-6853.67,3771.72,2.49,2.517||-1
+Gtw1005bintgrg2gfabespoke|Garage 2, Port Gellhorn|Port Gellhorn|Towns|-6482.067|3621.478|4.931|0.2465|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|21000|int_grg_2_gfa|-6480.29,3613.87,4.84,-2.895||2
+Gtw1008bintgrg2gfabespoke|Garage 3, Port Gellhorn|Port Gellhorn|Towns|-6426.183|4355.778|10.249|1.0259|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|21000|int_grg_2_gfa|-6419.57,4351.61,10.38,-2.116||2
+Gtw1007cintgrg2gfabespoke|Garage 4, Port Gellhorn|Port Gellhorn|Towns|-6288.588|4496.291|10.232|-1.9199|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|21000|int_grg_2_gfa|-6295.88,4499.09,10.25,1.222||2
+Gnblel05intgrg2gfabespoke|Garage 1, Waning Sands|Waning Sands|Towns|-985.488|5444.558|40.652|-2.5011|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|36000|int_grg_2_gfa|-990.05,5450.90,40.68,0.640||2
+Gnblel01intgrg7gfabespoke1|Garage 2, Waning Sands|Waning Sands|Towns|-487.305|4472.966|5.287|-2.8714|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-489.81,4481.79,5.32,0.270||2
+Gnblel01intgrg7gfabespoke2|Garage 3, Waning Sands|Waning Sands|Towns|-479.041|4427.096|3.840|-1.3025|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-487.87,4424.61,3.78,1.839||2
+Gnblel01intgrg7gfabespoke5|Garage 4, Waning Sands|Waning Sands|Towns|-443.613|4303.608|3.797|-1.3245|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-452.49,4301.32,3.76,1.817||2
+Gnblel01intgrg7gfabespoke|Garage 5, Waning Sands|Waning Sands|Towns|-436.127|4222.177|3.766|-2.2284|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-443.42,4227.74,3.82,0.913||2
+Gnblel01intgrg7gfabespoke6|Garage 6, Waning Sands|Waning Sands|Towns|-349.029|4498.582|3.811|-1.2771|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-357.79,4495.88,3.80,1.864||2
+Gnblel01intgrg7gfabespoke3|Garage 7, Waning Sands|Waning Sands|Towns|-331.288|4433.553|3.732|1.3018|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-340.09,4436.04,3.78,1.302||2
+Gnblel01intgrg7gfabespoke4|Garage 8, Waning Sands|Waning Sands|Towns|-324.042|4331.870|3.761|-2.8737|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-326.52,4340.70,3.74,0.268||2
+Gnblel01intgrg7gfabespoke7|Garage 9, Waning Sands|Waning Sands|Towns|-318.147|4384.832|3.762|-1.3102|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-326.99,4382.42,3.80,1.831||2
+Gnblel02bintgrg7gfabespoke4|Garage 10, Waning Sands|Waning Sands|Towns|-62.212|3658.611|3.161|1.0993|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-54.02,3654.49,3.13,-2.042||2
+Gnblel02bintgrg7gfabespoke14|Garage 11, Waning Sands|Waning Sands|Towns|-49.175|3676.963|2.776|0.7787|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-42.70,3670.47,2.83,-2.363||2
+Gnblel02bintgrg7gfabespoke9|Garage 12, Waning Sands|Waning Sands|Towns|-26.554|3625.030|2.777|-1.7725|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-35.55,3626.81,2.84,1.369||2
+Gnblel02bintgrg7gfabespoke|Garage 13, Waning Sands|Waning Sands|Towns|-17.706|3531.253|2.639|1.3973|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|-26.71,3532.89,2.68,1.397||2
+Gnblel02bintgrg7gfabespoke8|Garage 14, Waning Sands|Waning Sands|Towns|21.124|3664.498|2.658|-2.9107|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|18.97,3673.41,2.68,0.231||2
+Gnblel02bintgrg7gfabespoke10|Garage 15, Waning Sands|Waning Sands|Towns|51.060|3384.976|2.663|0.4147|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|54.81,3376.61,2.67,-2.727||2
+Gnblel02bintgrg7gfabespoke12|Garage 16, Waning Sands|Waning Sands|Towns|59.581|3724.080|2.659|0.2284|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|61.71,3715.16,2.68,-2.913||2
+Gnblel02bintgrg7gfabespoke11|Garage 17, Waning Sands|Waning Sands|Towns|73.899|3675.626|2.660|-2.9152|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|71.79,3684.55,2.63,0.226||2
+Gnblel02bintgrg7gfabespoke3|Garage 18, Waning Sands|Waning Sands|Towns|85.321|3346.929|2.671|-2.7506|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|81.78,3355.39,2.74,0.391||2
+Gnblel02bintgrg7gfabespoke6|Garage 19, Waning Sands|Waning Sands|Towns|97.029|3566.335|2.661|1.7717|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|106.00,3568.22,2.68,-1.370||2
+Gnblel02bintgrg7gfabespoke13|Garage 20, Waning Sands|Waning Sands|Towns|146.209|3563.349|2.676|-1.4135|-2.70|-5.57|-0.04|2.81|5.55|3.40|2|81000|int_grg_7_gfa|137.16,3561.86,2.68,1.728||2
+Gnblel02eintgrg13gfa|Garage 21, Waning Sands|Waning Sands|Towns|251.945|3909.689|2.337|1.8518|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|74000|int_grg_13_gfa|254.09,3902.27,2.35,-2.861||0
+Gnb01eintgrg12gfa|Garage 22, Waning Sands|Waning Sands|Towns|300.264|4670.910|5.219|1.7453|-1.81|-0.01|-0.04|8.86|13.51|3.31|4|175000|int_grg_12_gfa|294.56,4664.41,5.18,-2.967||0
+Gnb01intgrg11gfabespoke|Garage 23, Waning Sands|Waning Sands|Towns|714.078|3693.152|7.099|-1.0036|-4.11|-4.85|-0.04|3.22|4.20|3.33|2|75000|int_grg_11_gfa|709.66,3699.48,7.14,0.567||0
+Gnb01intgrg8gfabespoke|Garage 24, Waning Sands|Waning Sands|Towns|812.980|3506.517|5.773|0.5760|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|73000|int_grg_8_gfa|817.07,3500.40,5.75,-2.566||2
+Gtw710intgrg2gfabespoke|Garage 1, Watson Bay|Watson Bay|Towns|-5015.659|-3067.353|1.865|-0.6916|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|42000|int_grg_2_gfa|-5020.74,-3073.28,1.75,2.450||2
+Gtw728intgrg5gfabespoke|Garage 2, Watson Bay|Watson Bay|Towns|-4633.035|-3176.519|2.066|-2.8713|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|43000|int_grg_5_gfa|-4634.94,-3169.66,2.09,0.270||2
+Gtw722intgrg2gfabespoke|Garage 3, Watson Bay|Watson Bay|Towns|-4616.638|-3287.702|1.751|-0.0000|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|42000|int_grg_2_gfa|-4616.77,-3295.51,1.89,-3.142||2
+Gtw728intgrg5gfabespoke1|Garage 4, Watson Bay|Watson Bay|Towns|-4517.601|-3094.448|4.083|-3.1416|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|43000|int_grg_5_gfa|-4517.60,-3087.33,4.08,-0.000||2
+Gtw730intgrg5gfabespoke|Garage 5, Watson Bay|Watson Bay|Towns|-4487.131|-3037.144|3.357|-1.5708|-2.26|-3.52|-0.05|2.26|4.59|3.01|1|43000|int_grg_5_gfa|-4494.25,-3037.14,3.37,1.571||2
+Gnb49intgrg8gfabespoke|Garage 1, Leaf Links|Leaf Links|Vice Beach|878.966|2394.185|3.525|-0.5236|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|61000|int_grg_8_gfa|875.37,2387.76,3.50,2.618||2
+Gvi01intgrg13gfa1|Garage 1, Ocean Beach|Ocean Beach|Vice Beach|975.251|1408.044|2.327|-3.9444|-4.12|-4.29|-0.04|4.06|4.29|3.01|2|62000|int_grg_13_gfa|980.61,1402.49,2.20,-2.374||0
+Gsb45intgrg3gfabespoke|Garage 2, Ocean Beach|Ocean Beach|Vice Beach|1557.020|1189.490|3.471|-3.1416|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|29000|int_grg_3_gfa|1557.02,1196.70,3.37,-0.000||2
+Gnb01intgrg6gfabespoke|Garage 1, Washington Beach|Washington Beach|Vice Beach|854.005|3411.819|6.561|-1.0315|-6.78|-4.08|-0.04|6.85|4.06|3.64|4|146000|int_grg_6_gfa|847.43,3407.85,6.55,2.110||2
+Gmasfm11intgrg2gfabespoke|Garage 1, Airport|Airport|Vice City|-2951.438|-1696.516|1.926|1.8169|-2.95|-4.21|-0.04|2.68|3.46|4.21|1|30000|int_grg_2_gfa|-2943.83,-1694.74,1.96,-1.325||2
+Gnb46intgrg14gfabespoke|Garage 1, Decor District|Decor District|Vice City|171.549|2408.514|3.289|-1.5708|-3.46|-4.51|-0.04|3.54|4.51|3.14|2|63000|int_grg_14_gfa|179.66,2408.47,3.33,-1.571||-1
+Gnb46intgrg6gfabespoke|Garage 2, Decor District|Decor District|Vice City|190.050|2370.979|3.783|-2.6180|-6.78|-4.08|-0.04|6.85|4.06|3.64|4|146000|int_grg_6_gfa|186.18,2377.61,3.78,0.524||2
+Gss25intgrg3gfabespoke|Garage 1, Little Cuba|Little Cuba|Vice City|-1099.448|-39.131|2.053|1.5708|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|26000|int_grg_3_gfa|-1092.24,-39.13,2.01,-1.571||2
+Gds41intgrg12gfa|Garage 1, Peacock Estates|Peacock Estates|Vice City|-1238.050|-2599.571|2.314|-2.4435|-1.81|-0.01|-0.04|8.86|13.51|3.31|4|262000|int_grg_12_gfa|-1229.57,-2601.26,2.35,-0.873||0
+Gds42intgrg8gfabespoke|Garage 2, Peacock Estates|Peacock Estates|Vice City|-968.203|-2769.391|1.655|0.2251|-4.04|-3.76|-0.04|4.23|4.22|3.15|2|110000|int_grg_8_gfa|-966.47,-2776.54,1.76,-2.916||2
+Gmasfm07intgrg3gfabespoke|Garage 1, Southside|Southside|Vice City|-2635.135|-2132.521|3.333|-1.3090|-2.26|-3.61|-0.04|2.26|3.46|3.16|1|23000|int_grg_3_gfa|-2642.10,-2134.39,3.24,1.833||2
